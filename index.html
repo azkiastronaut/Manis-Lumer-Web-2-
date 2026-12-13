@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Manis Lumer | Sweet Moments, Sweet Memories</title>
+    <title>Manis Lumer | Your Daily Dose of Sweetness</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +30,6 @@
         </nav>
     </div>
 </header>
-
 
 <main>
 <section class="hero" id="home">
@@ -77,75 +75,6 @@
     </div>
 
 </section>
-
-<dialog id="myModal1" class="popup-box1" id="order-form">
-    <div class="form">
-        <p class="judul-form"><u>Data Pesanan</u></p>
-
-        <div class="kategori-group">
-            <p>Pesanan</p>
-            <label class="btn-option">
-                <input type="radio" name="pesanan" value="DCS">
-                <span>Donat Cokelat Sprinkle</span>
-            </label>
-            <label class="btn-option">
-                <input type="radio" name="pesanan" value="EKCO">
-                <span>Es Krim Cokelat Oreo</span>
-            </label>
-            <label class="btn-option">
-                <input type="radio" name="pesanan" value="EKVS">
-                <span>Es Krim Vanilla Sprinkle</span>
-            </label>
-            <label class="btn-option">
-                <input type="radio" name="pesanan" value="Racikanku">
-                <span>Racikanku</span>
-            </label>
-        </div>
-
-        <div class="kategori-group">
-            <p>Jumlah</p>
-            <label class="btn-option">
-                <input type="radio" name="jumlah" value="1">
-                <span>1</span>
-            </label>
-            <label class="btn-option">
-                <input type="radio" name="jumlah" value="2">
-                <span>2</span>
-            </label>
-            <label class="btn-option">
-                <input type="radio" name="jumlah" value="3">
-                <span>3</span>
-            </label>
-            <label class="btn-option">
-                <input type="radio" name="jumlah" value="6">
-                <span>6</span>
-            </label>
-        </div>
-
-        <p class="q3">Penerima</p>
-        <div class="nama-nomor">
-            <input type="text" class="nama-pelanggan" placeholder="Nama" required>
-            <input type="text" class="nomor-pelanggan" placeholder="Nomor WhatsApp" required>
-        </div>
-        <input type="text" class="alamat-pelanggan" placeholder="Alamat Pengantaran" required>
-        <div class="closing">
-            <button type="submit" onclick="document.getElementById('myModal1').close(); document.getElementById('myModal2').showModal()">Kirim Pesanan</button>
-            <form method="dialog">
-                <button type="submit">Tutup</button> 
-            </form>
-        </div>
-    </div>
-</dialog>
-
-<dialog id="myModal2" class="popup-box2">
-    <div class="form-sent">
-        <p class="order-sent"><u>Pesanan Diterima</u></p>
-        <p class="thanks-note">Terima kasih! Pesanan akan segera diantarkan ke alamat Anda.</p>
-        <form method="dialog">
-            <button>Kembali ke menu</button> 
-        </form>
-    </div>
-</dialog>
 
 <section class="promo-section" id="promo">
     <div class="section-heading">
@@ -372,7 +301,7 @@
                     <div class="option-title">
                         <span>01</span>
                         <div>
-                            <h3>Pilih Dasar</h3>
+                            <h3>Pilih Jenis Dessert</h3>
                             <p>Choose your dessert</p>
                         </div>
                     </div>
@@ -427,6 +356,28 @@
     </form>
 </section>
 
+<dialog id="myModal1" class="popup-box1">
+    <div class="popup-content">
+        <p><u>✦ Data Penerima</u></p>
+        <label for="nama-pelanggan">Nama</label>
+        <input type="text" class="nama-pelanggan" required>
+
+        <label for="nomor-pelanggan">Nomor WhatsApp</label>
+        <input type="text" class="nomor-pelanggan" required>
+
+        <label for="alamat-pelanggan">Alamat Pengantaran</label>
+        <input type="text" class="alamat-pelanggan" required>
+
+        <label for="catatan">Catatan (Opsional)</label>
+        <input type="text" class="catatan">
+
+        <form method="dialog">
+            <button type="submit">Kirim</button>
+            <button type="button" onclick="document.getElementById('myModal1').close()">Tutup</button>
+        </form>
+    </div>
+</dialog>
+
 <section class="testimonial-section" id="testimoni">
     <div class="section-heading">
         <span class="eyebrow">SWEET WORDS</span>
@@ -473,9 +424,9 @@
             </p>
 
             <div class="customer">
-                <div class="customer-avatar avatar-three">N</div>
+                <div class="customer-avatar avatar-three">C</div>
                 <div>
-                    <strong>Neira</strong>
+                    <strong>Cindy</strong>
                     <span>Dessert Enthusiast</span>
                 </div>
             </div>
@@ -530,56 +481,6 @@
     </div>
 </section>
 
-
-<!-- ================= FAQ ================= -->
-
-<section class="faq-section" id="faq">
-
-    <div class="section-heading">
-        <span class="eyebrow">NEED TO KNOW?</span>
-        <h2>Frequently Asked Questions</h2>
-        <p>Beberapa hal yang mungkin ingin kamu ketahui.</p>
-    </div>
-
-
-    <div class="faq-container">
-
-        <details class="faq-item">
-            <summary>Bagaimana cara memesan dessert?</summary>
-            <p>
-                Pilih produk favoritmu, kemudian klik tombol pesan.
-                Kamu akan diarahkan ke WhatsApp untuk melanjutkan
-                pemesanan.
-            </p>
-        </details>
-
-        <details class="faq-item">
-            <summary>Apakah bisa custom dessert?</summary>
-            <p>
-                Tentu! Kamu bisa memilih dasar dessert, rasa,
-                dan topping sesuai selera melalui fitur
-                Racik Dessert-mu Sendiri.
-            </p>
-        </details>
-
-        <details class="faq-item">
-            <summary>Apakah dessert dibuat setiap hari?</summary>
-            <p>
-                Kami mengutamakan kesegaran produk dan
-                menyiapkan dessert sesuai jadwal produksi toko.
-            </p>
-        </details>
-
-        <details class="faq-item">
-            <summary>Bagaimana cara mengetahui harga produk?</summary>
-            <p>
-                Harga produk dapat dilihat pada bagian menu
-                dan promo yang tersedia di website.
-            </p>
-        </details>
-    </div>
-</section>
-
 <section class="cta-section">
     <div class="cta-decoration">✦</div>
     <span class="eyebrow">LIFE IS BETTER WITH DESSERT</span>
@@ -598,8 +499,8 @@
             </a>
 
             <p>
-                A little sweetness can make
-                a big difference in your day.
+                A little sweetness can make a big difference in your day. <br><br>
+                ⚲ 42 Victoria Street.
             </p>
         </div>
 
@@ -615,7 +516,6 @@
             <h3>Information</h3>
             <a href="#about">About Us</a>
             <a href="#testimoni">Testimonials</a>
-            <a href="#faq">FAQ</a>
         </div>
 
         <div class="footer-column">
@@ -634,6 +534,5 @@
     </div>
 
 </footer>
-
 </body>
 </html>
